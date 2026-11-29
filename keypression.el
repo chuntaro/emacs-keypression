@@ -573,7 +573,7 @@ hook."
                (skip-taskbar . t)
                (user-size . t)
                (user-position . t)
-               (icon-type nil)
+               (icon-type . nil)
                (min-width  . 0)
                (min-height . 0)
                (border-width . 0)
